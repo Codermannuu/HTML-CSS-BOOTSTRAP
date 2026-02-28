@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: bolder;
+        }
+        nav{
+            height:100px;
+            display:flex;
+            justify-content:space-between;
+            align-items: center;
+            background-color: gold;
+        }
+        #logoblock,#menublock{
+            height:100px;
+            width:400px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        #menublock>a{
+            text-decoration:none;
+            color:black;
+        }
+        #logoblock img{
+            height:140px;
+            mix-blend-mode: multiply;
+        }
+        #photoblock{
+            height:85vh;
+            background-color: lightgrey;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        #left,#right{
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            height:500px;
+            width:500px;
+            background-color: white;
+            border-radius: 30px;
+
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div id="logoblock">
+            <img src="https://th.bing.com/th/id/OIP.CukDXSevfNa1B9Z7vMf7yQHaEK?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"/>
+            </div>
+        <div id="menublock" style="width:600px">
+            <a href="">HOME</a>
+            <a href="">ABOUT</a>
+            <a href="">CONTACT</a>
+            <a href="">PROFILE</a>
+        </div>
+    </nav>
+    <br>
+    <div id="photoblock">
+        <div id="left">
+            <img src="https://api.runbazaar.com/media/__sized__/product_img/2024/10/09/RBIbIlHT/headphone1-smart_crop-c0-5__0-5-750x750-70.jpg" style="height:426.6px"/>
+        </div>
+        <div id="right">
+            <img src="https://sm.mashable.com/t/mashable_in/image/default/uploads252fcard252fimage252f1600239252fbdbd9511-afda-4504-88_zjak.960.png" style="height:426.6px"/>
+        </div>
+    </div>
+</body>
+</html>
